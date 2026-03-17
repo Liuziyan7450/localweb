@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920, initial-scale=1.0" />
+  <title>江西职业技术大学学生军工素养画像管理系统</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <header class="topbar">
+      <h1>江西职业技术大学学生军工素养画像管理系统</h1>
+      <div class="stats-grid" id="statsGrid"></div>
+    </header>
+
+    <section class="main-content">
+      <div class="panel left-charts">
+        <div>
+          <h3>文训铸魂 / 维度均分</h3>
+          <div class="chart" id="leftOverviewChart"></div>
+        </div>
+        <div>
+          <h3>武训立身 / 维度均分</h3>
+          <div class="chart" id="leftBottomChart"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>9维军工素养综合雷达图</h2>
+        <div class="chart" id="radarChart"></div>
+      </div>
+
+      <div class="panel student-info">
+        <h2>学生信息卡</h2>
+        <ul id="studentInfoList"></ul>
+      </div>
+    </section>
+
+    <section class="bottom-content">
+      <div class="panel table-wrap">
+        <h2>测评点数据表</h2>
+        <div class="scrollable">
+          <table class="data-table" id="dataTable">
+            <thead>
+              <tr>
+                <th>测评点编号</th>
+                <th>测评点名称</th>
+                <th>所属模块</th>
+                <th>所属维度</th>
+                <th>时间</th>
+                <th>分数</th>
+                <th>备注</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="modules-wrap" id="moduleCards"></div>
+    </section>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
